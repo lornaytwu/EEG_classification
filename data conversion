@@ -1,0 +1,54 @@
+import os
+import pandas as pd
+import numpy as np
+import pyedflib
+import glob
+
+# AMS: Used code from another file, used for my thesis
+# used D:/ as example, put your own directory here
+os.chdir(r"D:\archive")
+
+## glob will fetch the filenames for you and put them in a list
+output_folder = "D:/archive/"
+files = sorted(glob.glob(r"D:/archive/SN???.edf"))
+scorings = sorted(glob.glob("*scoring.txt"))
+# check path
+print(os.path.exists(files[0]))
+
+
+# list 'signals' to store data during conversion
+signals = []
+# nr of signals in all of the datasets
+channels = 8 
+
+
+for j, file in enumerate(files):
+
+    # get the data from each file and put it in the object 'signals'
+    edf = pyedflib.EdfReader(file)
+
+    for i in range(channels):
+        signal = edf.readSignal(i)
+        signals.append(signal)
+
+
+    # now the scoring needs to be added to the dataframe 
+    scoring = pd.read_csv(scorings[j])
+
+    # each signal has 256 Hz * 30s rows per epoch. So each label must be multiplied
+    scoring  = scoring.loc[scoring.index.repeat(7680)].reset_index(drop=True)
+
+    signals.append(scoring)
+
+    signals = pd.DataFrame(signals)
+
+    # store data in csv. need to change .edf to .csv This is not correct but you get the gist used replace as suggested by chatgpt
+    filename = os.path.join(
+        output_folder,
+        os.path.basename(file).replace(".edf", ".csv")
+    )
+
+    # write .csv with correct filename 
+    signals.to_csv(filename)
+
+    edf.close()  
