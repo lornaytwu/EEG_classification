@@ -1,0 +1,70 @@
+import os
+import pandas as pd
+import numpy as np
+import pyedflib
+import glob
+
+# AMS: Used code from another file, used for my thesis
+# used D:/ as example, put your own directory here
+os.chdir(r"D:\archive")
+
+## glob will fetch the filenames for you and put them in a list
+output_folder = "D:/archive/"
+files = sorted(glob.glob(r"D:/archive/SN???.edf"))
+scorings = sorted(glob.glob("*scoring.txt"))
+
+# check path
+print(os.path.exists(files[0]))
+
+
+# list 'signals' to store data during conversion
+
+# nr of signals in all of the datasets
+channels = 8 
+
+
+for j, file in enumerate(files):
+
+    signals = {}
+    # get the data from each file and put it in the object 'signals'
+    edf = pyedflib.EdfReader(file)
+
+    
+    for i in range(channels):
+        signal = edf.readSignal(i)
+        signals[f"channel_{i+1}"] = signal # append was the wrong one 
+
+
+    # now the scoring needs to be added to the dataframe 
+    scoring = pd.read_csv(scorings[j])
+
+    # Read scoring
+    scoring = pd.read_csv(scorings[j])
+
+    # bet this can be done faster 
+    scoring = scoring.loc[:, " Annotation"] # whitespace first in string
+    scoring = scoring.str.contains("Sleep stage")  # Filter for sleep stage annotations
+    scoring = scoring.loc[scoring.index.repeat(7680)].reset_index(drop=True)     # Repeat each scoring label 7680 times
+    
+    length = min(len(scoring), len(signals["channel_1"])) 
+
+    print(length) 
+    print(len(scoring)-len(signals["channel_1"]))
+
+
+    signals = pd.DataFrame(signals)
+    signals = signals.iloc[0:length,:]
+    scoring = scoring[0:length]
+    signals["Scoring"] = scoring
+
+
+
+    filename = os.path.join(
+        output_folder,
+        os.path.basename(file).replace(".edf", ".npy")
+    )
+
+    # write .csv with correct filename 
+    np.save(filename, signals)
+
+    edf.close()  
