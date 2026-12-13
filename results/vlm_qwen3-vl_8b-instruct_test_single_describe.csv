@@ -1,0 +1,406 @@
+epoch_index,true,pred,raw,error
+77095,N3,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+14504,W,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves and some slowing, while the EOG displays slow rolling eye movements and brief bursts of rapid activity.  
+Answer: N1",
+28086,N2,W,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays minimal, slow eye movements without rapid bursts or blinks.  
+Answer: W",
+77312,N3,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+47398,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp fluctuations.  
+Answer: N1",
+113593,N3,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, slow rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N2",
+14694,N2,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (suggestive of spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, with no rapid, sharp eye movements characteristic of REM.  
+Answer: W",
+59050,W,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, with no rapid, sharp eye movements characteristic of REM.  
+Answer: W",
+75696,N1,N1,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid blinks or sharp eye movements.  
+Answer: N1",
+113604,N3,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+28139,N2,REM,"The EEG shows low-amplitude mixed activity with occasional sharp waves, while the EOG displays rapid, sharp eye movements, particularly around 15–20 seconds, consistent with REM sleep.  
+Answer: REM",
+28631,N1,REM,"The EEG shows low-amplitude mixed activity with occasional sharp, transient waves suggestive of K-complexes or spindles, while the EOG displays intermittent, rapid eye movements consistent with REM sleep.  
+Answer: REM",
+29034,N1,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves and brief bursts of faster waves, while the EOG displays slow rolling eye movements and some blinks, consistent with light sleep.  
+Answer: N1",
+41470,N3,N1,"The EEG shows low-amplitude, mixed-frequency activity with occasional slow waves and no prominent spindles or K-complexes. The EOG displays slow, rolling eye movements without rapid, sharp movements, suggesting non-REM sleep.  
+Answer: N1",
+51382,N3,N1,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent slow rolling eye movements and some rapid blinks, consistent with light sleep or transition states.  
+Answer: N1",
+71730,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays occasional slow rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N1",
+61842,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves or spindles, while the EOG displays occasional slow rolling eye movements and no rapid, sharp eye movements.  
+Answer: N1",
+115572,N3,N1,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+124961,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+27303,W,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+77486,N2,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves and some slowing, while the EOG displays slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+29752,W,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (suggesting spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, rapid eye movements and blinks, especially around 5–6 s and 15–16 s, consistent with active eye movement.  
+Answer: W",
+47834,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid blinks or sharp eye movements.  
+Answer: N1",
+28263,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+41500,N2,REM,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, rapid eye movements, particularly around 15–20 seconds, consistent with REM sleep.  
+Answer: REM",
+114166,REM,N2,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves, spindles, or K-complexes, consistent with light sleep. The EOG displays slow, rolling eye movements without the rapid, sharp movements characteristic of REM, suggesting N1 or N2 sleep.  
+Answer: N2",
+41505,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves, spindles, or K-complexes, consistent with light sleep. The EOG displays occasional slow rolling eye movements and some blinks, but no rapid, sharp eye movements.  
+Answer: N1",
+28664,N1,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves, while the EOG displays slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+21005,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+125646,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays slow rolling eye movements with occasional blinks, consistent with N1 sleep.  
+Answer: N1",
+61703,N3,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (suggesting spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and occasional larger blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+71723,N2,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves, while the EOG displays slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+24481,N3,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+17916,N3,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+51097,N3,N1,"The EEG shows low-amplitude mixed activity with occasional slow waves and no prominent spindles or K-complexes, while the EOG displays slow rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+17961,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with occasional sharp, transient waves suggestive of K-complexes or spindles, while the EOG displays slow, rolling eye movements consistent with N1 sleep.  
+Answer: N1",
+28484,N2,N2,"The EEG shows low-amplitude mixed activity with occasional sharp, transient waves resembling K-complexes, while the EOG displays slow rolling eye movements and a brief period of rapid eye movements near the end.  
+Answer: N2",
+17131,W,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, with no rapid, sharp eye movements characteristic of REM.  
+Answer: W",
+18676,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity without prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+15581,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp fluctuations.  
+Answer: N1",
+41664,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves, spindles, or K-complexes, consistent with light sleep. The EOG displays slow, rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N1",
+47957,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+51284,N1,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, with no rapid, sharp eye movements characteristic of REM.  
+Answer: W",
+29528,W,N1,"The EEG shows low-amplitude mixed activity with occasional slow waves and no prominent spindles or K-complexes, while the EOG displays intermittent slow rolling eye movements and some rapid blinks, consistent with light sleep.  
+Answer: N1",
+72274,N2,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional sharp waves resembling K-complexes and some slow waves, while the EOG displays slow rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N2",
+17659,REM,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, small-amplitude eye movements and blinks, consistent with light sleep or transition states.  
+Answer: W",
+47788,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp fluctuations.  
+Answer: N1",
+21313,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays occasional slow rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+24428,W,N1,"The EEG shows low-amplitude, mixed-frequency activity without prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+47875,N3,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+47833,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+18835,N1,N1,"The EEG shows low-amplitude mixed activity with no prominent spindles or K-complexes, and the EOG displays slow rolling eye movements without rapid bursts, suggesting a non-REM stage.  
+Answer: N1",
+130125,N3,N1,"The EEG shows low-amplitude, mixed-frequency activity with occasional slow waves and no prominent spindles or K-complexes. The EOG displays intermittent slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+90090,N1,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, with no rapid, sharp eye movements characteristic of REM.  
+Answer: W",
+24479,N3,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+21436,W,N1,"The EEG shows low-amplitude, mixed-frequency activity without prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid saccades.  
+Answer: N1",
+28296,N2,N1,"The EEG shows low-amplitude mixed activity with occasional slow waves and no prominent spindles or K-complexes, while the EOG displays slow rolling eye movements without rapid, sharp movements.  
+Answer: N1",
+17910,N3,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays slow, rolling eye movements with no rapid, sharp eye movements, suggesting no REM phase.  
+Answer: N2",
+89771,N1,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves and some slowing, while the EOG displays slow rolling eye movements and a brief period of rapid eye movements near the end.  
+Answer: N1",
+90219,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with occasional slow waves and no prominent spindles or K-complexes. The EOG displays slow rolling eye movements, consistent with N1 sleep, but no rapid eye movements or bursts of activity.  
+Answer: N1",
+14420,N2,N2,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves, suggestive of sleep spindles, while the EOG displays slow rolling eye movements and a brief, sharp upward deflection around 15 seconds, consistent with a K-complex.  
+Answer: N2",
+27520,N2,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (suggesting spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, small-amplitude eye movements and blinks, but no rapid, sharp eye movements characteristic of REM.  
+Answer: W",
+27412,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+24593,N2,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, small-amplitude eye movements and blinks, but no rapid, sharp eye movements characteristic of REM.  
+Answer: W",
+124927,N1,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, suggesting minimal eye movement.  
+Answer: N1",
+15565,N2,N2,"The EEG shows low-amplitude mixed activity with occasional sharp, transient waves resembling K-complexes, while the EOG displays slow rolling eye movements and a brief, sharp upward deflection around 6 seconds, consistent with a brief eye movement or blink.  
+Answer: N2",
+17677,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves, spindles, or K-complexes, consistent with light sleep. The EOG displays slow, rolling eye movements without the rapid, sharp movements characteristic of REM sleep.  
+Answer: N1",
+42092,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp fluctuations.  
+Answer: N1",
+129835,W,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves or spindles, while the EOG displays intermittent, slow rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N1",
+61916,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts or sharp waves.  
+Answer: N1",
+14856,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity without prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+62056,REM,REM,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, sharp, rapid eye movements, especially around 5–6 s and 10–11 s, consistent with active eye movement.  
+Answer: REM",
+24827,W,W,"The EEG shows low-amplitude, mixed-frequency activity without prominent spindles or K-complexes, and the EOG displays frequent, small-amplitude eye movements with occasional larger blinks, consistent with light sleep or wakefulness.  
+Answer: W",
+28310,N2,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves and some slowing, while the EOG displays slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+24744,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves, spindles, or K-complexes, consistent with light sleep. The EOG displays occasional slow rolling eye movements but no rapid, sharp eye movements or blinks.  
+Answer: N1",
+51390,N3,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (suggesting spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+96280,N2,N2,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent slow rolling eye movements and some rapid blinks, consistent with light sleep or transition states.  
+Answer: N2",
+17891,N2,N2,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves, spindles, or K-complexes, consistent with light sleep. The EOG displays slow, rolling eye movements without the rapid, sharp movements characteristic of REM, suggesting N1 or N2 sleep.  
+Answer: N2",
+24379,W,W,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves or spindles, and the EOG displays intermittent, small-amplitude eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: W",
+21538,N1,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+24881,W,W,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, with no rapid, sharp eye movements characteristic of REM.  
+Answer: W",
+51352,N3,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, small-amplitude eye movements and blinks, but no rapid, sharp eye movements characteristic of REM.  
+Answer: N2",
+15617,W,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves and some slowing, while the EOG displays slow rolling eye movements and brief bursts of rapid activity.  
+Answer: N1",
+41594,N2,N2,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent slow rolling eye movements and some blinks, consistent with light sleep or transition states.  
+Answer: N2",
+59853,W,W,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves or spindles, while the EOG displays frequent, small-amplitude eye movements and occasional blinks, consistent with light sleep or wakefulness.  
+Answer: W",
+113975,W,W,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+51347,N3,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, slow rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N2",
+77234,N3,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+24726,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+125340,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+75474,N2,W,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays minimal, slow eye movements without rapid, sharp fluctuations.  
+Answer: W",
+48012,N2,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional sharp, transient waves resembling K-complexes, while the EOG displays slow, rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N2",
+47864,N3,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves, while the EOG displays slow rolling eye movements and a brief, sharp eye movement near 25 seconds.  
+Answer: N1",
+29608,N2,REM,"The EEG shows low-amplitude mixed activity with occasional sharp, transient waves resembling K-complexes, while the EOG displays brief, sharp upward deflections consistent with rapid eye movements.  
+Answer: REM",
+115415,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity without prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp fluctuations.  
+Answer: N1",
+18465,REM,N2,"The EEG shows low-amplitude mixed activity with occasional sharp waves, while the EOG displays slow rolling eye movements and a brief, sharp upward deflection near 25 seconds, consistent with a K-complex.  
+Answer: N2",
+77867,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays slow rolling eye movements with a brief, sharp upward deflection around 22 seconds, consistent with N1 stage.
+
+Answer: N1",
+129336,W,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves and some slowing, while the EOG displays slow rolling eye movements and brief bursts of rapid activity.  
+Answer: N1",
+42140,W,REM,"The EEG shows low-amplitude mixed activity with occasional sharp waves, while the EOG displays frequent, rapid eye movements, particularly around 15–20 seconds, consistent with REM sleep.  
+Answer: REM",
+41760,N1,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays slow, rolling eye movements without the sharp, rapid movements characteristic of REM.  
+Answer: N2",
+14877,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+76347,N1,W,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays minimal, slow eye movements without rapid blinks or sharp, rapid eye movements.  
+Answer: W",
+17269,W,W,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, with no rapid, sharp eye movements characteristic of REM.  
+Answer: W",
+72626,N2,N2,"The EEG shows low-amplitude mixed activity with occasional sharp waves, while the EOG displays slow rolling eye movements and a brief, sharp upward deflection around 20 seconds, consistent with a K-complex.  
+Answer: N2",
+77186,REM,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (suggesting spindles) and no prominent slow waves or K-complexes. The EOG displays slow, rolling eye movements with no rapid, sharp eye movements, inconsistent with REM sleep.
+
+Answer: N2",
+47959,REM,W,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness.  
+Answer: W",
+75933,N2,W,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays minimal, slow eye movements without rapid, sharp movements.  
+Answer: W",
+115569,N3,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves, spindles, or K-complexes, consistent with light sleep. The EOG displays occasional slow rolling eye movements, but no rapid, sharp eye movements characteristic of REM.  
+Answer: N1",
+59222,N2,N2,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves, consistent with sleep spindles, while the EOG displays slow rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N2",
+114152,REM,W,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves or spindles, while the EOG displays frequent, rapid eye movements and blinks, especially around 5–7 seconds and 10–12 seconds.  
+Answer: W",
+18836,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity without prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid saccades.  
+Answer: N1",
+29456,N2,N2,"The EEG shows low-amplitude mixed activity with occasional sharp, transient waves resembling K-complexes, while the EOG displays slow rolling eye movements and brief, sharp deflections consistent with eye movements or blinks.  
+Answer: N2",
+77221,N3,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+129415,W,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves and some slowing, while the EOG displays slow rolling eye movements and a brief period of rapid eye movements near the end.  
+Answer: N1",
+27594,N1,N2,"The EEG shows low-amplitude mixed activity with occasional sharp, transient waves suggestive of K-complexes or spindles, while the EOG displays slow rolling eye movements and brief bursts of rapid activity, consistent with N2 sleep.  
+Answer: N2",
+89654,N2,N2,"The EEG shows low-amplitude mixed activity with occasional sharp, transient waves resembling K-complexes and some slow waves, while the EOG displays slow rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N2",
+129813,W,N1,"The EEG shows low-amplitude, mixed-frequency activity without prominent spindles or K-complexes, and the EOG displays slow rolling eye movements with occasional blinks, consistent with stage N1.  
+Answer: N1",
+15421,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+29284,REM,N2,"The EEG shows low-amplitude mixed activity with occasional sharp, transient waves suggestive of K-complexes, while the EOG displays slow rolling eye movements and a brief, sharp upward deflection around 15 seconds, consistent with a brief eye movement or blink.  
+Answer: N2",
+129707,W,N1,"The EEG shows low-amplitude mixed activity with occasional slow waves and no prominent spindles or K-complexes, while the EOG displays slow rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+129712,W,W,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, rapid eye movements and blinks, consistent with active eye movement rather than slow rolling movements.  
+Answer: W",
+28874,N1,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief, sharp waves suggestive of K-complexes or spindles, while the EOG displays minimal slow rolling eye movements and no rapid eye movements.  
+Answer: N2",
+72178,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts or sharp waves.  
+Answer: N1",
+130251,N1,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves and some slowing, while the EOG displays slow rolling eye movements and a brief period of rapid eye movements near the end.  
+Answer: N1",
+28532,N1,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves, while the EOG displays slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+77516,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+113678,N2,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, small-amplitude eye movements and blinks, consistent with light sleep or transition states.  
+Answer: W",
+62020,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves or spindles, and the EOG displays occasional slow rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N1",
+14759,N2,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, small-amplitude eye movements and blinks, but no rapid, sharp eye movements characteristic of REM.  
+Answer: N2",
+129989,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves or spindles, and the EOG displays occasional slow rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N1",
+115400,N3,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays slow, rolling eye movements without the sharp, rapid movements characteristic of REM.  
+Answer: N2",
+41892,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity without prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+47806,N1,N1,"The EEG shows low-amplitude mixed activity with no clear spindles or K-complexes, and the EOG displays slow rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+72551,N2,N1,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves, consistent with sleep spindles, and no prominent slow waves or K-complexes. The EOG displays slow rolling eye movements, particularly noticeable around 25 seconds, which is more characteristic of N1 than REM.  
+Answer: N1",
+14727,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity without prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+17685,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp fluctuations.  
+Answer: N1",
+47207,N1,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp fluctuations.  
+Answer: N1",
+96362,N2,W,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves or spindles, while the EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness.  
+Answer: W",
+125379,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity without prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp fluctuations.  
+Answer: N1",
+71726,W,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves and some slowing, while the EOG displays slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+115417,REM,N1,"The EEG shows low-amplitude mixed activity with occasional slow waves and no prominent spindles or K-complexes, while the EOG displays slow rolling eye movements and a brief period of rapid eye movements near the end.  
+Answer: N1",
+59382,W,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+76013,N1,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, consistent with N1 sleep.  
+Answer: N1",
+16053,N2,N1,"The EEG shows low-amplitude mixed activity with occasional slow rolling eye movements in the EOG, consistent with N1 sleep. There are no spindles, K-complexes, or slow waves, and the EOG lacks the rapid, sharp movements characteristic of REM.
+
+Answer: N1",
+28889,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays occasional slow rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+76262,N2,W,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays minimal, slow eye movements without rapid blinks or sharp eye movements.  
+Answer: W",
+21233,W,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves and some slowing, while the EOG displays slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+27651,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+75475,N3,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays minimal slow rolling eye movements and no rapid, sharp eye movements, suggesting no active REM phase.
+
+Answer: N2",
+15020,N2,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (suggestive of spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, slow rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N2",
+20798,N3,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional sharp waves and some slow waves, while the EOG displays slow rolling eye movements and a brief, sharp eye movement around 22 seconds.  
+Answer: N2",
+61786,N3,W,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves, consistent with sleep spindles, and no prominent slow waves or K-complexes. The EOG displays intermittent, rapid eye movements, particularly around 20–25 seconds, suggesting active eye movement rather than slow rolling movements.  
+Answer: W",
+21160,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves or spindles, while the EOG displays occasional slow rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N1",
+114243,N2,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+115320,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+114153,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity with occasional slow waves and no prominent spindles or K-complexes. The EOG displays intermittent slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+77384,REM,REM,"The EEG shows low-amplitude, mixed-frequency activity with occasional sharp, transient waves suggestive of K-complexes or spindles, while the EOG displays intermittent, rapid eye movements consistent with REM sleep.  
+Answer: REM",
+75443,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid blinks or sharp eye movements.  
+Answer: N1",
+77224,N3,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+113534,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts or sharp waves.  
+Answer: N1",
+125163,REM,W,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves, spindles, or K-complexes, consistent with light sleep. The EOG displays intermittent, low-amplitude eye movements and blinks, but no rapid, sharp eye movements characteristic of REM.  
+Answer: W",
+76086,N1,W,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays minimal, slow eye movements without rapid blinks or sharp, rapid eye movements.  
+Answer: W",
+29189,N1,N1,"The EEG shows low-amplitude mixed activity with occasional slow waves and no prominent spindles or K-complexes, while the EOG displays slow rolling eye movements without rapid, sharp movements.  
+Answer: N1",
+27700,N2,N2,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves, consistent with sleep spindles, and no prominent slow waves or K-complexes. The EOG displays slow rolling eye movements, particularly noticeable around 5–6 seconds and again near 20–22 seconds, without the rapid, sharp movements characteristic of REM.  
+Answer: N2",
+90200,N2,N2,"The EEG shows low-amplitude mixed activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent slow rolling eye movements and a brief, sharp downward deflection around 25 seconds, consistent with a possible eye movement artifact.  
+Answer: N2",
+129418,W,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves and some slowing, while the EOG displays slow rolling eye movements and brief bursts of rapid activity.  
+Answer: N1",
+115667,W,REM,"The EEG shows low-amplitude mixed activity with occasional sharp waves, while the EOG displays frequent, rapid eye movements, particularly around 25–27 seconds, consistent with REM sleep.  
+Answer: REM",
+47116,W,N1,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid blinks or sharp eye movements.  
+Answer: N1",
+27479,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity without prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+51040,N2,N1,"The EEG shows low-amplitude mixed activity with occasional slow waves and no prominent spindles or K-complexes, while the EOG displays slow rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+59584,REM,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (suggestive of spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, rapid eye movements and blinks, particularly around 12–15 seconds and 25 seconds, consistent with arousal or REM-like activity.  
+Answer: W",
+89996,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves or spindles, while the EOG displays occasional slow rolling eye movements without rapid, sharp bursts.  
+Answer: N1",
+75652,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays minimal slow rolling eye movements, consistent with light sleep.  
+Answer: N1",
+75612,N3,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays slow, rolling eye movements without the sharp, rapid movements characteristic of REM.  
+Answer: N2",
+14367,N3,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (suggesting spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, small-amplitude eye movements and blinks, but no rapid, sharp eye movements characteristic of REM.  
+Answer: W",
+15897,N1,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow rolling eye movements without rapid, sharp movements.  
+Answer: N1",
+47808,N1,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, consistent with N1 sleep.  
+Answer: N1",
+95800,N2,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+113715,N2,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, slow rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N2",
+16204,N1,N1,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+27802,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid blinks or sharp eye movements.  
+Answer: N1",
+17262,W,W,"The EEG shows low-amplitude, mixed-frequency activity with no prominent slow waves or spindles, and the EOG displays occasional small eye movements but no rapid, sharp eye movements or rolling movements.  
+Answer: W",
+17550,N2,REM,"The EEG shows low-amplitude mixed activity with occasional sharp, transient waves suggestive of K-complexes or spindles, while the EOG displays intermittent, rapid eye movements, particularly around 25 seconds, consistent with REM sleep.  
+Answer: REM",
+113841,N1,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+47764,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity without spindles or K-complexes, and the EOG displays occasional slow rolling eye movements and a brief, sharp upward deflection around 5 seconds, consistent with light sleep.  
+Answer: N1",
+61455,W,N1,"The EEG shows low-amplitude, mixed-frequency activity with no clear spindles or K-complexes, and the EOG displays slow, rolling eye movements without the rapid, sharp movements characteristic of REM.  
+Answer: N1",
+59194,REM,REM,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, rapid eye movements, particularly around 7–8 seconds and 24–25 seconds, consistent with REM sleep.
+
+Answer: REM",
+72242,N2,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid bursts, suggesting non-REM sleep.  
+Answer: N1",
+15817,REM,N1,"The EEG shows low-amplitude, mixed-frequency activity with no prominent spindles or K-complexes, and the EOG displays slow, rolling eye movements without rapid, sharp movements.  
+Answer: N1",
+95542,N1,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and blinks, with no rapid, sharp eye movements characteristic of REM.  
+Answer: W",
+77662,N3,REM,"The EEG shows low-amplitude mixed activity with occasional slow waves and no prominent spindles or K-complexes, while the EOG displays slow rolling eye movements and a sharp increase in rapid eye movements near the end, consistent with REM sleep.  
+Answer: REM",
+72265,N1,N1,"The EEG shows low-amplitude mixed activity with occasional slow waves and no prominent spindles or K-complexes, while the EOG displays slow rolling eye movements without rapid, sharp movements.  
+Answer: N1",
+28740,N1,W,"The EEG shows low-amplitude mixed activity with occasional sharp waves and no prominent slow waves, while the EOG displays intermittent rapid eye movements and blinks, consistent with arousal or light sleep.  
+Answer: W",
+125499,N3,N2,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (suggestive of spindles) and no prominent slow waves or K-complexes. The EOG displays intermittent, small-amplitude eye movements and blinks, but no rapid, sharp eye movements characteristic of REM.  
+Answer: N2",
+72504,N1,N1,"The EEG shows low-amplitude mixed activity with occasional sharp waves, while the EOG displays slow rolling eye movements, consistent with N1 sleep.  
+Answer: N1",
+18911,W,REM,"The EEG shows low-amplitude mixed activity with occasional sharp, transient waves suggestive of K-complexes or spindles, while the EOG displays intermittent, rapid eye movements consistent with REM sleep.  
+Answer: REM",
+24858,W,W,"The EEG shows low-amplitude mixed activity with occasional sharp, transient waves suggestive of K-complexes or spindles, while the EOG displays frequent, rapid eye movements and blinks, particularly around 20–25 seconds, indicating active eye movement.  
+Answer: W",
+58935,N2,W,"The EEG shows low-amplitude, mixed-frequency activity with occasional brief bursts of faster waves (likely spindles) and no prominent slow waves or K-complexes. The EOG displays frequent, small-amplitude eye movements and occasional larger blinks, consistent with light sleep or wakefulness transitions.  
+Answer: W",
+129771,W,W,"The EEG shows low-amplitude mixed activity with occasional slow waves and no prominent spindles or K-complexes, while the EOG displays frequent, rapid eye movements and blinks, especially around 15–20 seconds.  
+Answer: W",
+72336,W,REM,"The EEG shows low-amplitude mixed activity with occasional sharp, transient waves suggestive of K-complexes or spindles, while the EOG displays intermittent rapid eye movements, particularly around 10–15 seconds, consistent with REM sleep.  
+Answer: REM",
